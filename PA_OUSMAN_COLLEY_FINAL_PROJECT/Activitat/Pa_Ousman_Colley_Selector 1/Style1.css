@@ -1,0 +1,32 @@
+<style>
+    body {
+        font-family: Arial
+        bg-color:grey
+        color: blue;
+        line-height: 1.9;
+    }
+
+    h1 {
+        font-family: Georgia
+        color: blue
+        background-color: red
+    }
+
+    h2 {
+        font-family: Georgia
+        color:white
+        background-color: grey
+    }
+
+    p {
+        font-size: 18px;
+        color: green;
+        background-color: grey;
+    }
+
+    blockquote {
+        font-style: italic;
+        color: pink;
+        background-color: white;
+    }
+</style>

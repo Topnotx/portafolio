@@ -1,0 +1,42 @@
+:root{
+    /* Colors */
+    --color-primary:#B4FF4F;
+    --color-secondary:#44242d;
+    --color-background:#dfd43a;
+    --color-text:#1f492c;
+
+      /* Medidas */
+      --font-size1:100px;
+      --font-size2:75px;
+      --font-size3:50px;
+      --font-size4:25px;
+
+}
+body{ color:var(--color-text);
+    font-size: var(--font-size4);
+    background-color:var(--color-background);
+
+}
+h1 {
+    color:var(--color-primary);
+    font-size:var(--font-size1)
+}
+p { background-color:var(--color-background);
+    color:var(--color-secondary);
+    font-size:var(--font-size2);
+}
+
+h2 {
+    color:var(--color-text);
+    font-size:var(--font-size3);
+
+}
+p {
+    color:var(--color-text);
+    font-size: var(--font-size4);
+}
+footer{
+    font-size:var(--font-size1);
+    color:var(--color-secondary);
+
+}

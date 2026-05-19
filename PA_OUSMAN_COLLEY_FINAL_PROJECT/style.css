@@ -1,0 +1,306 @@
+:root {
+    /* colors */
+    --PaOusman-principal: #d22323;
+    --PaOusman-secundari: #5f6563a0;
+    --PaOusman-fosc: #222222;
+    --PaOusman-clar: #e7aa29f9;
+    --PaOusman-blanc: #ffffff;
+
+    /* mides */
+    --PaOusman-x-petit: 0.3rem;
+    --PaOusman-petit: 0.8rem;
+    --PaOusman-mitja: 1.2rem;
+    --PaOusman-gran: 2.0rem;
+    --PaOusman-x-gran: 2.5rem;
+
+    /* altura */
+    --PaOusman-altura-hero: 15.0rem;
+    --PaOusman-altura-card: 12.0rem;
+    --PaOusman-altura-hobby: 9.0rem;   
+    --PaOusman-altura-experiencia: 6.0rem;
+    --PaOusman-altura-contacte: 7.2rem; 
+
+    /* transició */
+    --PaOusman-transicio: all 0.4s ease;
+}
+
+/* global */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a, button, .card, .section, .hobby-box, .navbar a {
+    transition: var(--PaOusman-transicio);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--PaOusman-clar);
+    display: flex;
+    justify-content: center;
+    padding: var(--PaOusman-petit);
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: var(--PaOusman-blanc);
+    border-radius: var(--PaOusman-petit);
+    padding: var(--PaOusman-mitja);
+}
+
+/* navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: var(--PaOusman-mitja);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--PaOusman-fosc);
+    padding:var(--PaOusman-x-petit);
+    border-radius: var(--PaOusman-petit);
+    font-weight:400;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar a:hover {
+    background: var(--PaOusman-principal);
+    color: var(--PaOusman-blanc);
+    transform: scale(1.05);
+}
+.search-container {
+    display: flex;
+    justify-content: center;
+}
+.search-input {
+    flex: 1;
+    margin: 0 10px;
+    padding: 8px;
+    border: 2px solid var(--PaOusman-clar);
+    border-radius: 10px;
+    font-size: 16px;
+}
+/* capçalera */
+
+.header-title {
+    border-radius: var(--PaOusman-gran);
+    text-align: center;
+    padding: var(--PaOusman-mitja);
+    margin-bottom: var(--PaOusman-mitja);
+    color: goldenrod;
+    font-size: var(--PaOusman-gran);
+}
+
+.header-title:hover {
+    background: var(--PaOusman-secundari);
+    color: var(--PaOusman-blanc);
+}
+
+/* hero */
+
+.hero {
+    height: var(--PaOusman-altura-hero);
+    background-image: url("images/new bernabau1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--PaOusman-blanc);
+    font-size: var(--PaOusman-gran);
+    text-align: center;
+}
+
+/* cerca */
+
+.search-section {
+  background: var(--PaOusman-p);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: var(--PaOusman-petit);
+    padding: var(--PaOusman-petit);
+    margin-bottom: var(--PaOusman-mitja);
+    flex-wrap: wrap;
+    gap: var(--PaOusman-petit);
+}
+
+.search-section:hover {
+    box-shadow: var(--PaOusman-clar);
+    cursor: pointer;
+    
+
+}
+
+/* dropdown */
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-btn {
+    background: var(--PaOusman-principal);
+    color: var(--PaOusman-blanc);
+    padding:var(--PaOusman-x-petit);
+    border-radius: var(--PaOusman-petit);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: var(--PaOusman-x-petit);
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-btn:hover {
+    background: var(--PaOusman-secundari);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: var(--PaOusman-blanc);
+    min-width: 180px;
+    border-radius: var(--PaOusman-petit);
+    box-shadow: var(--PaOusman-clar);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: var(--PaOusman-fosc);
+    padding: 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap:var(--PaOusman-x-petit);
+    font-style: inherit;
+}
+
+.dropdown-content a:hover {
+    background: var(--PaOusman-secundari);
+    color: var(--PaOusman-blanc);
+}
+
+/* dropdown hover */
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.search-btn {
+    background: var(--PaOusman-principal);
+    color: var(--PaOusman-blanc);
+    padding:var(--PaOusman-x-petit);
+    border-radius: var(--PaOusman-petit);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: var(--PaOusman-x-petit);
+    font-family: 'Poppins', sans-serif;
+}
+
+.search-btn:hover {
+    background: var(--PaOusman-secundari);
+    color: var(--PaOusman-blanc);
+}
+
+/* section */
+
+.section {
+    border-radius: var(--PaOusman-gran);
+    padding: var(--PaOusman-mitja);
+    margin-bottom: var(--PaOusman-mitja);
+    justify-content:space-around;
+    
+    
+}
+
+.section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px var(--PaOusman-clar);
+}
+
+/* experiencia */
+
+.cards {
+    display: flex;
+    gap: var(--PaOusman-mitja);
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    height: var(--PaOusman-altura-card);
+    padding: var(--PaOusman-petit);
+}
+
+.card:hover {
+    background: var(--PaOusman-clar);
+    transform: scale(1.03);
+}
+
+/* hobbies */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--PaOusman-mitja);
+}
+
+.hobby-box {
+    height: var(--PaOusman-altura-hobby);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--PaOusman-mitja);
+    text-align: center;
+}
+
+.hobby-box:hover {
+    background: var(--PaOusman-secundari);
+    transform: scale(1.05);
+    color: var(--PaOusman-blanc);
+}
+
+/* contacte */
+
+.contact {
+    height: var(--PaOusman-altura-contacte);
+    font-size: var(--PaOusman-mitja);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ========Responsive========= */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: var(--PaOusman-petit);
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        height: 180px;
+        font-size: 22px;
+    }
+}

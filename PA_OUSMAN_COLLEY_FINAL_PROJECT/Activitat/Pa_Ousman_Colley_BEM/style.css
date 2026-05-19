@@ -1,0 +1,107 @@
+:root {
+  /* Colors */
+  --color-primary: #cbd635;
+  --color-secondary: #e3ece0;
+  --color-bg: #dbd4c8;
+  --color-text: #0e0d04;
+  --background-image:var(--background-image)
+
+  /* Medidas */
+  --space-xs: 2rem;
+  --space-sm: 2rem;
+  --space-md: 3rem;
+  --space-lg: 4rem;
+
+  --radius: 10px;
+}
+
+/* Pagina */
+.page {
+  margin: 0,5;
+  font-family: Arial, 'Times New Roman', Times, serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Header */
+.page__header {
+  background-color: var(--color-primary);
+  color: rgb(236, 238, 234);
+  text-align: center;
+}
+
+
+.page__subtitle {
+  font-size: 1.1rem;
+}
+
+.page__highlight {
+  color: var(--color-secondary);
+  font-weight: bold;
+}
+
+/* Menu */
+.menu {
+  background-color: var(--color-secondary);
+}
+
+.menu__list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+
+}
+
+.menu__link {
+  text-decoration: none;
+  color: var(--color-text);
+  font-weight: bold;
+}
+
+.menu__link:hover {
+  text-decoration: underline;
+}
+
+/* Contingut */
+.content {
+  display: flex;
+  justify-content: center;
+}
+
+/* Cartas */
+.card {
+  background-color: white;
+  width: 550px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card__img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card__title {
+  margin: var(--space-sm);
+  color: var(--color-primary);
+}
+
+.card__text {
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--color-primary);
+}
+
+.footer__content {
+  text-align: center;
+ 
+}
+
+.footer__text {
+  color: rgb(232, 236, 232);
+  font-size: 0.9rem;
